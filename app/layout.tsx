@@ -2,14 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BrightCoat Painting | Licensed Painter | Melbourne, Victoria",
-  description: "BrightCoat Painting — licensed painters in Melbourne and surrounds. Interior and exterior painting, roof painting, commercial painting, deck staining. Free quotes. 5-year paint guarantee.",
-  keywords: "painter Melbourne, interior painting Melbourne, exterior painting Melbourne, commercial painter, roof painting Melbourne, deck staining, licensed painter VIC",
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
